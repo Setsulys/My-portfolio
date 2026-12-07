@@ -96,6 +96,20 @@
     - Développement d'un front-end en JavaScript affichant les informations gérées par le back.
     - Elaboration de tests unitaires avec JUnit
 
+- title: Analyse & modélisation prédictive des accidents routiers en France (2021)
+  context: Université Gustave Eiffel
+  status: Terminé
+  image: assets/images/projects/data.png
+  date: Octobre 2022 - Janvier 2023
+  technologies: [Python, Pandas, scikitlearn, Tensorflow]
+  links:
+    - https://github.com/Setsulys/Science_des_donnees_M1_2022_2023/blob/master/Projet/Projet_Analyse_des_donnees_Vong_Dos-Santos_LY-IENG.ipynb
+  description:
+    - Analyse exploratoire d'un jeu de données de plus de 248 000 enregistrements portant sur les accidents routiers en France.
+    - Exploration des caractéristiques des accidents, des usagers, des véhicules et de leur environnement.
+    - Étude des corrélations entre variables, notamment avec la gravité des accidents.
+    - Développement et comparaison de modèles de classification et de régression avec Scikit-learn (Random Forest, Decision Tree, KNN, Naive Bayes).
+    - Évaluation des performances des modèles à l'aide de métriques adaptées, notamment l'accuracy et l'erreur quadratique moyenne.
 
 - title: The Light Corridor
   context: Université Gustave Eiffel
